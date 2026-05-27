@@ -89,7 +89,7 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/ai-site-helping-with-software-production_1268-21621.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/ai-site-helping-with-software-production_1268-21621.jpg?_wi=1",
           imageAlt: "Futuristic digital marketing dashboard",
         },
         {
@@ -321,7 +321,7 @@ export default function LandingPage() {
               imageAlt: "Emily White, Lead AI Engineer",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/ai-site-helping-with-software-production_1268-21621.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/ai-site-helping-with-software-production_1268-21621.jpg?_wi=2",
           imageAlt: "diverse male CEO tech portrait",
         },
       ]}

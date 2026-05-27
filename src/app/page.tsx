@@ -231,13 +231,17 @@ export default function LandingPage() {
       useInvertedBackground={true}
       faqs={[
         {
-          id: "faq-1",          title: "What types of businesses do you work with?",          content: "We partner with a diverse range of businesses, from startups to established enterprises, across various industries. Our solutions are scalable and adaptable to meet unique business needs."},
+          id: "faq-1",          title: "What industries and business sizes do you typically serve?",          content: "ACSAI collaborates with a wide spectrum of clients, ranging from dynamic startups and small-to-medium enterprises (SMEs) to large corporations across various sectors including e-commerce, technology, healthcare, finance, and professional services. Our adaptable strategies and bespoke solutions are designed to cater to diverse operational scales and industry-specific requirements, ensuring optimal growth and digital transformation for every partner."
+        },
         {
-          id: "faq-2",          title: "How do you measure success for digital marketing campaigns?",          content: "We focus on key performance indicators (KPIs) relevant to your goals, such as ROI, conversion rates, website traffic, engagement, lead generation, and brand visibility. We provide regular reports and insights."},
+          id: "faq-2",          title: "How does ACSAI ensure a high ROI for digital marketing efforts?",          content: "Our approach to digital marketing is rigorously data-driven. We initiate with a comprehensive audit, define precise KPIs aligned with your business objectives, and implement a multifaceted strategy encompassing SEO, SEM, social media, content marketing, and email campaigns. Continuous monitoring, A/B testing, and performance analysis allow us to optimize campaigns in real-time, ensuring maximum efficiency and a demonstrable return on your investment. We provide transparent, detailed reports that highlight progress and impact."
+        },
         {
-          id: "faq-3",          title: "What is the typical timeline for a web development project?",          content: "Project timelines vary greatly depending on complexity, features, and client feedback. A standard informational website might take 4-8 weeks, while a complex e-commerce platform could take several months. We provide detailed project plans with estimated timelines."},
+          id: "faq-3",          title: "What is the typical development process and timeline for a custom web or AI solution?",          content: "Our development process is structured yet flexible, typically following agile methodologies. It begins with discovery and requirements gathering, followed by design, development sprints, rigorous testing, and deployment. Post-launch, we offer ongoing support and maintenance. Timelines vary significantly based on project scope and complexity. A basic website might take 4-6 weeks, while an intricate AI-powered application could span several months. We provide clear project roadmaps and regular communication throughout the development cycle."
+        },
         {
-          id: "faq-4",          title: "Can you integrate AI automation with our existing systems?",          content: "Yes, our AI automation solutions are designed for seamless integration with most existing CRM, ERP, and other business systems. Our team will assess your current infrastructure to ensure a smooth transition and optimal performance."},
+          id: "faq-4",          title: "What kind of post-launch support and maintenance does ACSAI offer?",          content: "ACSAI is committed to your long-term success. Our post-launch support includes a comprehensive maintenance package tailored to your needs, covering security updates, performance monitoring, bug fixes, and feature enhancements. We offer various support tiers, from ad-hoc assistance to dedicated retainer services, ensuring your digital assets remain secure, efficient, and up-to-date with the latest technologies. Our goal is to provide peace of mind and continuous operational excellence."
+        },
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/businesswoman-working-laptop_23-2151953956.jpg"
       imageAlt="Customer service representative with holographic chatbot interface"
@@ -253,12 +257,12 @@ export default function LandingPage() {
       useInvertedBackground={false}
       background={{
         variant: "plain"}}
-      tag="Get in Touch"
-      title="Let's Build Your Digital Future Together"
-      description="Ready to transform your business? Contact us today to discuss your project and discover how ACSAI can drive your success in the digital era."
-      inputPlaceholder="Enter your email"
-      buttonText="Send Inquiry"
-      termsText="By clicking Send Inquiry you're confirming that you agree with our Terms and Conditions."
+      tag="Let's Connect"
+      title="Unlock Your Business Potential with ACSAI"
+      description="Have a question or a project in mind? Our team is ready to provide tailored insights and solutions. Reach out to us, and let's start a conversation about how we can help your business thrive."
+      inputPlaceholder="Your Email Address"
+      buttonText="Get a Free Consultation"
+      termsText="By clicking 'Get a Free Consultation', you agree to ACSAI's Privacy Policy and Terms of Service."
     />
   </div>
 
@@ -267,7 +271,7 @@ export default function LandingPage() {
       logoText="ACSAI"
       columns={[
         {
-          title: "Services",          items: [
+          title: "Our Services",          items: [
             {
               label: "Digital Marketing",              href: "#services"},
             {
@@ -275,7 +279,7 @@ export default function LandingPage() {
             {
               label: "AI Automation",              href: "#services"},
             {
-              label: "Branding",              href: "#services"},
+              label: "Branding & Design",              href: "#services"},
             {
               label: "Business Solutions",              href: "#services"},
           ],
@@ -287,11 +291,21 @@ export default function LandingPage() {
             {
               label: "Our Team",              href: "#team"},
             {
-              label: "Testimonials",              href: "#testimonials"},
+              label: "Success Stories",              href: "#testimonials"},
             {
               label: "FAQ",              href: "#faq"},
             {
-              label: "Contact",              href: "#contact"},
+              label: "Contact Us",              href: "#contact"},
+          ],
+        },
+        {
+          title: "Resources",          items: [
+            {
+              label: "Blog",              href: "#"},
+            {
+              label: "Case Studies",              href: "#"},
+            {
+              label: "Support",              href: "#"},
           ],
         },
         {
@@ -300,10 +314,12 @@ export default function LandingPage() {
               label: "Privacy Policy",              href: "#"},
             {
               label: "Terms of Service",              href: "#"},
+            {
+              label: "Cookie Policy",              href: "#"},
           ],
         },
       ]}
-      copyrightText="© 2024 ACSAI. All rights reserved."
+      copyrightText="© 2024 ACSAI. All rights reserved. | Empowering Digital Futures"
     />
   </div>
       </ReactLenis>

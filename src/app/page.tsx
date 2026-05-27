@@ -87,7 +87,7 @@ export default function LandingPage() {
       <MediaAbout
       useInvertedBackground={true}
       title="About ACSAI: Innovating for Digital Success"
-      description="At ACSAI, we are passionate about empowering businesses with cutting-edge digital capabilities. With a team of seasoned experts, we blend creativity with technology to craft solutions that drive engagement, streamline operations, and accelerate growth. Our commitment to excellence and client-centric approach ensures that we deliver measurable results, transforming your challenges into opportunities in the fast-evolving digital landscape."
+      description="ACSAI empowers businesses with cutting-edge digital capabilities, blending creativity with technology to craft innovative solutions. We drive engagement, streamline operations, and accelerate growth, transforming challenges into opportunities for our clients."
       imageSrc="http://img.b2bpic.net/free-photo/multiethnic-tech-venture-company-securing-funding-pioneering-software_482257-125200.jpg"
       imageAlt="Diverse team collaborating on a digital marketing strategy"
     />

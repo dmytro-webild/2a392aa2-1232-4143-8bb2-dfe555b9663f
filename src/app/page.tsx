@@ -34,37 +34,21 @@ export default function LandingPage() {
       <NavbarStyleApple
       navItems={[
         {
-          name: "Home",
-          id: "#home",
-        },
+          name: "Home",          id: "#home"},
         {
-          name: "About",
-          id: "#about",
-        },
+          name: "About",          id: "#about"},
         {
-          name: "Services",
-          id: "#services",
-        },
+          name: "Services",          id: "#services"},
         {
-          name: "Solutions",
-          id: "#solutions",
-        },
+          name: "Solutions",          id: "#solutions"},
         {
-          name: "Team",
-          id: "#team",
-        },
+          name: "Team",          id: "#team"},
         {
-          name: "Testimonials",
-          id: "#testimonials",
-        },
+          name: "Testimonials",          id: "#testimonials"},
         {
-          name: "FAQ",
-          id: "#faq",
-        },
+          name: "FAQ",          id: "#faq"},
         {
-          name: "Contact",
-          id: "#contact",
-        },
+          name: "Contact",          id: "#contact"},
       ]}
       brandName="ACSAI"
     />
@@ -73,45 +57,28 @@ export default function LandingPage() {
   <div id="home" data-section="home">
       <HeroBillboardCarousel
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       title="Transforming Ideas into Intelligent Digital Solutions"
       description="ACSAI delivers innovative digital marketing, web development, AI automation, branding, and business solutions to help your business thrive in the digital era."
       buttons={[
         {
-          text: "Get Started",
-          href: "#contact",
-        },
+          text: "Get Started",          href: "#contact"},
         {
-          text: "Learn More",
-          href: "#about",
-        },
+          text: "Learn More",          href: "#about"},
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/ai-site-helping-with-software-production_1268-21621.jpg?_wi=1",
-          imageAlt: "Futuristic digital marketing dashboard",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/ai-site-helping-with-software-production_1268-21621.jpg",          imageAlt: "Futuristic digital marketing dashboard"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/hacking-script-running-hideout-pcs_482257-87163.jpg",
-          imageAlt: "Modern web development workspace",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/hacking-script-running-hideout-pcs_482257-87163.jpg",          imageAlt: "Modern web development workspace"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-robot-hummingbird_23-2151443848.jpg",
-          imageAlt: "AI automation robot interacting with holographic interface",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-robot-hummingbird_23-2151443848.jpg",          imageAlt: "AI automation robot interacting with holographic interface"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/circuit-board-chip-technology-concept_53876-132228.jpg",
-          imageAlt: "Branding expert sketching concepts on digital tablet",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/circuit-board-chip-technology-concept_53876-132228.jpg",          imageAlt: "Branding expert sketching concepts on digital tablet"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg",
-          imageAlt: "Professionals collaborating around a business solution display",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg",          imageAlt: "Professionals collaborating around a business solution display"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/black-squares-pattern-background_1123-379.jpg",
-          imageAlt: "ACSAI logo with glowing circuit board pattern",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/black-squares-pattern-background_1123-379.jpg",          imageAlt: "ACSAI logo with glowing circuit board pattern"},
       ]}
     />
   </div>
@@ -134,29 +101,19 @@ export default function LandingPage() {
       features={[
         {
           icon: LineChart,
-          title: "Digital Marketing",
-          description: "Unlock your online potential with our data-driven strategies for SEO, SEM, social media, and content marketing.",
-        },
+          title: "Digital Marketing",          description: "Unlock your online potential with our data-driven strategies for SEO, SEM, social media, and content marketing."},
         {
           icon: Code,
-          title: "Web Development",
-          description: "Craft stunning, responsive, and high-performance websites and applications tailored to your vision.",
-        },
+          title: "Web Development",          description: "Craft stunning, responsive, and high-performance websites and applications tailored to your vision."},
         {
           icon: LayoutDashboard,
-          title: "AI Automation",
-          description: "Integrate intelligent automation solutions to streamline operations, enhance efficiency, and drive innovation.",
-        },
+          title: "AI Automation",          description: "Integrate intelligent automation solutions to streamline operations, enhance efficiency, and drive innovation."},
         {
           icon: Palette,
-          title: "Branding & Design",
-          description: "Build a powerful and memorable brand identity with our creative design and strategic branding services.",
-        },
+          title: "Branding & Design",          description: "Build a powerful and memorable brand identity with our creative design and strategic branding services."},
         {
           icon: Briefcase,
-          title: "Business Solutions",
-          description: "Optimize your business processes and achieve strategic goals with our expert consulting and custom solutions.",
-        },
+          title: "Business Solutions",          description: "Optimize your business processes and achieve strategic goals with our expert consulting and custom solutions."},
       ]}
       title="Our Core Services"
       description="Leveraging expertise across diverse digital domains, we provide comprehensive services tailored to your business needs."
@@ -172,65 +129,23 @@ export default function LandingPage() {
       carouselMode="buttons"
       products={[
         {
-          id: "prod-1",
-          brand: "ACSAI Solutions",
-          name: "E-commerce Accelerator",
-          price: "Custom Quote",
-          rating: 5,
-          reviewCount: "120",
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-with-computer_23-2149930993.jpg",
-          imageAlt: "E-commerce website design on a laptop",
-        },
+          id: "prod-1",          brand: "ACSAI Solutions",          name: "E-commerce Accelerator",          price: "Custom Quote",          rating: 5,
+          reviewCount: "120",          imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-with-computer_23-2149930993.jpg",          imageAlt: "E-commerce website design on a laptop"},
         {
-          id: "prod-2",
-          brand: "ACSAI AI",
-          name: "Intelligent Analytics Dashboard",
-          price: "Custom Quote",
-          rating: 5,
-          reviewCount: "95",
-          imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169842.jpg",
-          imageAlt: "AI-powered analytics dashboard app on a phone",
-        },
+          id: "prod-2",          brand: "ACSAI AI",          name: "Intelligent Analytics Dashboard",          price: "Custom Quote",          rating: 5,
+          reviewCount: "95",          imageSrc: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169842.jpg",          imageAlt: "AI-powered analytics dashboard app on a phone"},
         {
-          id: "prod-3",
-          brand: "ACSAI Marketing",
-          name: "Full-Stack Digital Campaigns",
-          price: "Custom Quote",
-          rating: 5,
-          reviewCount: "150",
-          imageSrc: "http://img.b2bpic.net/free-photo/tablet-with-applications_1134-123.jpg",
-          imageAlt: "Visual representation of a digital marketing campaign",
-        },
+          id: "prod-3",          brand: "ACSAI Marketing",          name: "Full-Stack Digital Campaigns",          price: "Custom Quote",          rating: 5,
+          reviewCount: "150",          imageSrc: "http://img.b2bpic.net/free-photo/tablet-with-applications_1134-123.jpg",          imageAlt: "Visual representation of a digital marketing campaign"},
         {
-          id: "prod-4",
-          brand: "ACSAI Branding",
-          name: "Premium Brand Identity Package",
-          price: "Custom Quote",
-          rating: 5,
-          reviewCount: "70",
-          imageSrc: "http://img.b2bpic.net/free-photo/two-male-graphic-designers-holding-color-swatch_1170-765.jpg",
-          imageAlt: "Modern logo design on a metallic surface",
-        },
+          id: "prod-4",          brand: "ACSAI Branding",          name: "Premium Brand Identity Package",          price: "Custom Quote",          rating: 5,
+          reviewCount: "70",          imageSrc: "http://img.b2bpic.net/free-photo/two-male-graphic-designers-holding-color-swatch_1170-765.jpg",          imageAlt: "Modern logo design on a metallic surface"},
         {
-          id: "prod-5",
-          brand: "ACSAI Automation",
-          name: "Smart Workflow Optimization",
-          price: "Custom Quote",
-          rating: 5,
-          reviewCount: "80",
-          imageSrc: "http://img.b2bpic.net/free-photo/automation-production-system-operation-precess-concept_53876-138637.jpg",
-          imageAlt: "Automated business processes with AI intervention",
-        },
+          id: "prod-5",          brand: "ACSAI Automation",          name: "Smart Workflow Optimization",          price: "Custom Quote",          rating: 5,
+          reviewCount: "80",          imageSrc: "http://img.b2bpic.net/free-photo/automation-production-system-operation-precess-concept_53876-138637.jpg",          imageAlt: "Automated business processes with AI intervention"},
         {
-          id: "prod-6",
-          brand: "ACSAI Web",
-          name: "Scalable Cloud Infrastructure",
-          price: "Custom Quote",
-          rating: 5,
-          reviewCount: "110",
-          imageSrc: "http://img.b2bpic.net/free-photo/security-cloud_1048-2442.jpg",
-          imageAlt: "Server rack with glowing blue lights",
-        },
+          id: "prod-6",          brand: "ACSAI Web",          name: "Scalable Cloud Infrastructure",          price: "Custom Quote",          rating: 5,
+          reviewCount: "110",          imageSrc: "http://img.b2bpic.net/free-photo/security-cloud_1048-2442.jpg",          imageAlt: "Server rack with glowing blue lights"},
       ]}
       title="Innovative Solutions for Modern Businesses"
       description="Explore our portfolio of cutting-edge solutions designed to elevate your brand, streamline operations, and boost performance."
@@ -245,32 +160,16 @@ export default function LandingPage() {
       useInvertedBackground={false}
       metrics={[
         {
-          id: "metric-1",
-          value: "300+",
-          title: "Satisfied Clients",
-          description: "Trusted by businesses worldwide.",
-          icon: Users,
+          id: "metric-1",          value: "300+",          title: "Satisfied Clients",          description: "Trusted by businesses worldwide.",          icon: Users,
         },
         {
-          id: "metric-2",
-          value: "150%",
-          title: "Average ROI",
-          description: "On digital marketing campaigns.",
-          icon: TrendingUp,
+          id: "metric-2",          value: "150%",          title: "Average ROI",          description: "On digital marketing campaigns.",          icon: TrendingUp,
         },
         {
-          id: "metric-3",
-          value: "99%",
-          title: "Client Retention",
-          description: "Building lasting partnerships.",
-          icon: Building2,
+          id: "metric-3",          value: "99%",          title: "Client Retention",          description: "Building lasting partnerships.",          icon: Building2,
         },
         {
-          id: "metric-4",
-          value: "24/7",
-          title: "Support Availability",
-          description: "Always here for your needs.",
-          icon: Headphones,
+          id: "metric-4",          value: "24/7",          title: "Support Availability",          description: "Always here for your needs.",          icon: Headphones,
         },
       ]}
       title="Driving Digital Success, Measurably"
@@ -285,44 +184,16 @@ export default function LandingPage() {
       useInvertedBackground={true}
       groups={[
         {
-          id: "leadership",
-          groupTitle: "Leadership Team",
-          members: [
+          id: "leadership",          groupTitle: "Leadership Team",          members: [
             {
-              id: "team-1",
-              title: "Alex Chen",
-              subtitle: "CEO & Founder",
-              detail: "Visionary leader driving ACSAI's mission and strategy.",
-              imageSrc: "http://img.b2bpic.net/free-photo/engineer-solar-panels-plant-using-vr-optimize-layouts-using-cad-software_482257-119665.jpg",
-              imageAlt: "Alex Chen, CEO & Founder",
-            },
+              id: "team-1",              title: "Alex Chen",              subtitle: "CEO & Founder",              detail: "Visionary leader driving ACSAI's mission and strategy.",              imageSrc: "http://img.b2bpic.net/free-photo/engineer-solar-panels-plant-using-vr-optimize-layouts-using-cad-software_482257-119665.jpg",              imageAlt: "Alex Chen, CEO & Founder"},
             {
-              id: "team-2",
-              title: "Sarah Lee",
-              subtitle: "Chief Technology Officer",
-              detail: "Architecting innovative solutions and overseeing technical excellence.",
-              imageSrc: "http://img.b2bpic.net/free-photo/office-worker-using-finance-graphs_23-2150408704.jpg",
-              imageAlt: "Sarah Lee, Chief Technology Officer",
-            },
+              id: "team-2",              title: "Sarah Lee",              subtitle: "Chief Technology Officer",              detail: "Architecting innovative solutions and overseeing technical excellence.",              imageSrc: "http://img.b2bpic.net/free-photo/office-worker-using-finance-graphs_23-2150408704.jpg",              imageAlt: "Sarah Lee, Chief Technology Officer"},
             {
-              id: "team-3",
-              title: "Mark Johnson",
-              subtitle: "Head of Marketing",
-              detail: "Spearheading digital growth strategies and brand development.",
-              imageSrc: "http://img.b2bpic.net/free-photo/bearded-man-using-phone-videocall_482257-115110.jpg",
-              imageAlt: "Mark Johnson, Head of Marketing",
-            },
+              id: "team-3",              title: "Mark Johnson",              subtitle: "Head of Marketing",              detail: "Spearheading digital growth strategies and brand development.",              imageSrc: "http://img.b2bpic.net/free-photo/bearded-man-using-phone-videocall_482257-115110.jpg",              imageAlt: "Mark Johnson, Head of Marketing"},
             {
-              id: "team-4",
-              title: "Emily White",
-              subtitle: "Lead AI Engineer",
-              detail: "Developing advanced AI automation and machine learning models.",
-              imageSrc: "http://img.b2bpic.net/free-photo/young-black-woman-office_641386-605.jpg",
-              imageAlt: "Emily White, Lead AI Engineer",
-            },
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/ai-site-helping-with-software-production_1268-21621.jpg?_wi=2",
-          imageAlt: "diverse male CEO tech portrait",
+              id: "team-4",              title: "Emily White",              subtitle: "Lead AI Engineer",              detail: "Developing advanced AI automation and machine learning models.",              imageSrc: "http://img.b2bpic.net/free-photo/young-black-woman-office_641386-605.jpg",              imageAlt: "Emily White, Lead AI Engineer"},
+          ]
         },
       ]}
       title="Meet Our Expert Team"
@@ -337,53 +208,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "testimonial-1",
-          name: "Jane Doe",
-          handle: "@TechInnovate",
-          testimonial: "ACSAI completely transformed our digital presence. Their marketing strategies are unparalleled, leading to a significant boost in our online engagement and conversions.",
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-work_23-2149097924.jpg",
-          imageAlt: "Jane Doe",
-        },
+          id: "testimonial-1",          name: "Jane Doe",          handle: "@TechInnovate",          testimonial: "ACSAI completely transformed our digital presence. Their marketing strategies are unparalleled, leading to a significant boost in our online engagement and conversions.",          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-smiley-man-work_23-2149097924.jpg",          imageAlt: "Jane Doe"},
         {
-          id: "testimonial-2",
-          name: "John Smith",
-          handle: "@SaaSGrowth",
-          testimonial: "The AI automation solutions provided by ACSAI are a game-changer. Our operational efficiency has improved dramatically, saving us countless hours and resources.",
-          imageSrc: "http://img.b2bpic.net/free-photo/team-young-colleagues-having-meeting-cafe_273609-15658.jpg",
-          imageAlt: "John Smith",
-        },
+          id: "testimonial-2",          name: "John Smith",          handle: "@SaaSGrowth",          testimonial: "The AI automation solutions provided by ACSAI are a game-changer. Our operational efficiency has improved dramatically, saving us countless hours and resources.",          imageSrc: "http://img.b2bpic.net/free-photo/team-young-colleagues-having-meeting-cafe_273609-15658.jpg",          imageAlt: "John Smith"},
         {
-          id: "testimonial-3",
-          name: "Emily White",
-          handle: "@LocalBizHero",
-          testimonial: "Our new website developed by ACSAI is simply fantastic. It's user-friendly, visually appealing, and has received incredible feedback from our customers. Highly recommend!",
-          imageSrc: "http://img.b2bpic.net/free-photo/cheerful-female-shoppers-staring-accessories-shop-window-holding-shopping-bags-standing-store-outside-front-view-through-glass-window-shopping-concept_74855-11592.jpg",
-          imageAlt: "Emily White",
-        },
+          id: "testimonial-3",          name: "Emily White",          handle: "@LocalBizHero",          testimonial: "Our new website developed by ACSAI is simply fantastic. It's user-friendly, visually appealing, and has received incredible feedback from our customers. Highly recommend!",          imageSrc: "http://img.b2bpic.net/free-photo/cheerful-female-shoppers-staring-accessories-shop-window-holding-shopping-bags-standing-store-outside-front-view-through-glass-window-shopping-concept_74855-11592.jpg",          imageAlt: "Emily White"},
         {
-          id: "testimonial-4",
-          name: "David Brown",
-          handle: "@FutureTechInc",
-          testimonial: "ACSAI's branding expertise gave our startup the professional edge we needed. Their creative vision and execution truly captured our essence and set us apart.",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-smiling-man-winter-sweater-is-posing-photographer-studio_613910-13711.jpg",
-          imageAlt: "David Brown",
-        },
+          id: "testimonial-4",          name: "David Brown",          handle: "@FutureTechInc",          testimonial: "ACSAI's branding expertise gave our startup the professional edge we needed. Their creative vision and execution truly captured our essence and set us apart.",          imageSrc: "http://img.b2bpic.net/free-photo/happy-smiling-man-winter-sweater-is-posing-photographer-studio_613910-13711.jpg",          imageAlt: "David Brown"},
         {
-          id: "testimonial-5",
-          name: "Sarah Green",
-          handle: "@GlobalCorpSol",
-          testimonial: "Their business solutions are top-notch. ACSAI helped us navigate complex challenges with strategic insights and innovative approaches that yielded impressive results.",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-businessmen-colleagues-talking-with-each-other_171337-891.jpg",
-          imageAlt: "Sarah Green",
-        },
+          id: "testimonial-5",          name: "Sarah Green",          handle: "@GlobalCorpSol",          testimonial: "Their business solutions are top-notch. ACSAI helped us navigate complex challenges with strategic insights and innovative approaches that yielded impressive results.",          imageSrc: "http://img.b2bpic.net/free-photo/happy-businessmen-colleagues-talking-with-each-other_171337-891.jpg",          imageAlt: "Sarah Green"},
         {
-          id: "testimonial-6",
-          name: "Michael Lee",
-          handle: "@StartupSpark",
-          testimonial: "The team at ACSAI is brilliant! They understood our needs perfectly and delivered a robust web application that exceeded all expectations. A truly valuable partner.",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-touching-face-mother_23-2147784513.jpg",
-          imageAlt: "Michael Lee",
-        },
+          id: "testimonial-6",          name: "Michael Lee",          handle: "@StartupSpark",          testimonial: "The team at ACSAI is brilliant! They understood our needs perfectly and delivered a robust web application that exceeded all expectations. A truly valuable partner.",          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-touching-face-mother_23-2147784513.jpg",          imageAlt: "Michael Lee"},
       ]}
       title="What Our Clients Say About ACSAI"
       description="Hear directly from businesses that have achieved remarkable success with our solutions."
@@ -396,25 +231,13 @@ export default function LandingPage() {
       useInvertedBackground={true}
       faqs={[
         {
-          id: "faq-1",
-          title: "What types of businesses do you work with?",
-          content: "We partner with a diverse range of businesses, from startups to established enterprises, across various industries. Our solutions are scalable and adaptable to meet unique business needs.",
-        },
+          id: "faq-1",          title: "What types of businesses do you work with?",          content: "We partner with a diverse range of businesses, from startups to established enterprises, across various industries. Our solutions are scalable and adaptable to meet unique business needs."},
         {
-          id: "faq-2",
-          title: "How do you measure success for digital marketing campaigns?",
-          content: "We focus on key performance indicators (KPIs) relevant to your goals, such as ROI, conversion rates, website traffic, engagement, lead generation, and brand visibility. We provide regular reports and insights.",
-        },
+          id: "faq-2",          title: "How do you measure success for digital marketing campaigns?",          content: "We focus on key performance indicators (KPIs) relevant to your goals, such as ROI, conversion rates, website traffic, engagement, lead generation, and brand visibility. We provide regular reports and insights."},
         {
-          id: "faq-3",
-          title: "What is the typical timeline for a web development project?",
-          content: "Project timelines vary greatly depending on complexity, features, and client feedback. A standard informational website might take 4-8 weeks, while a complex e-commerce platform could take several months. We provide detailed project plans with estimated timelines.",
-        },
+          id: "faq-3",          title: "What is the typical timeline for a web development project?",          content: "Project timelines vary greatly depending on complexity, features, and client feedback. A standard informational website might take 4-8 weeks, while a complex e-commerce platform could take several months. We provide detailed project plans with estimated timelines."},
         {
-          id: "faq-4",
-          title: "Can you integrate AI automation with our existing systems?",
-          content: "Yes, our AI automation solutions are designed for seamless integration with most existing CRM, ERP, and other business systems. Our team will assess your current infrastructure to ensure a smooth transition and optimal performance.",
-        },
+          id: "faq-4",          title: "Can you integrate AI automation with our existing systems?",          content: "Yes, our AI automation solutions are designed for seamless integration with most existing CRM, ERP, and other business systems. Our team will assess your current infrastructure to ensure a smooth transition and optimal performance."},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/businesswoman-working-laptop_23-2151953956.jpg"
       imageAlt="Customer service representative with holographic chatbot interface"
@@ -429,8 +252,7 @@ export default function LandingPage() {
       <ContactCenter
       useInvertedBackground={false}
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       tag="Get in Touch"
       title="Let's Build Your Digital Future Together"
       description="Ready to transform your business? Contact us today to discuss your project and discover how ACSAI can drive your success in the digital era."
@@ -445,66 +267,39 @@ export default function LandingPage() {
       logoText="ACSAI"
       columns={[
         {
-          title: "Services",
-          items: [
+          title: "Services",          items: [
             {
-              label: "Digital Marketing",
-              href: "#services",
-            },
+              label: "Digital Marketing",              href: "#services"},
             {
-              label: "Web Development",
-              href: "#services",
-            },
+              label: "Web Development",              href: "#services"},
             {
-              label: "AI Automation",
-              href: "#services",
-            },
+              label: "AI Automation",              href: "#services"},
             {
-              label: "Branding",
-              href: "#services",
-            },
+              label: "Branding",              href: "#services"},
             {
-              label: "Business Solutions",
-              href: "#services",
-            },
+              label: "Business Solutions",              href: "#services"},
           ],
         },
         {
-          title: "Company",
-          items: [
+          title: "Company",          items: [
             {
-              label: "About Us",
-              href: "#about",
-            },
+              label: "About Us",              href: "#about"},
             {
-              label: "Our Team",
-              href: "#team",
-            },
+              label: "Our Team",              href: "#team"},
             {
-              label: "Testimonials",
-              href: "#testimonials",
-            },
+              label: "Testimonials",              href: "#testimonials"},
             {
-              label: "FAQ",
-              href: "#faq",
-            },
+              label: "FAQ",              href: "#faq"},
             {
-              label: "Contact",
-              href: "#contact",
-            },
+              label: "Contact",              href: "#contact"},
           ],
         },
         {
-          title: "Legal",
-          items: [
+          title: "Legal",          items: [
             {
-              label: "Privacy Policy",
-              href: "#",
-            },
+              label: "Privacy Policy",              href: "#"},
             {
-              label: "Terms of Service",
-              href: "#",
-            },
+              label: "Terms of Service",              href: "#"},
           ],
         },
       ]}
